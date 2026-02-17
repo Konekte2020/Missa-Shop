@@ -55,22 +55,22 @@ const ExitIntentPopup = () => {
                     </button>
 
                     <div className="mb-8 flex justify-center">
-                        <div className="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center relative">
-                            <Gift className="w-10 h-10 text-primary" />
+                        <div className="w-20 h-20 bg-accent/10 rounded-full flex items-center justify-center relative">
+                            <Gift className="w-10 h-10 text-accent" />
                             <motion.div
                                 animate={{ scale: [1, 1.2, 1] }}
                                 transition={{ repeat: Infinity, duration: 2 }}
-                                className="absolute inset-0 bg-primary/5 rounded-full"
+                                className="absolute inset-0 bg-accent/5 rounded-full"
                             />
                         </div>
                     </div>
 
                     <h2 className="text-4xl font-black mb-4 tracking-tighter">ATTENDS ! 😱</h2>
                     <p className="text-lg text-muted-foreground mb-8">
-                        Ne pars pas les mains vides. Voici <span className="text-primary font-bold">10% DE RÉDUCTION</span> sur ta première commande.
+                        Ne pars pas les mains vides. Voici <span className="text-accent font-bold">10% DE RÉDUCTION</span> sur ta première commande.
                     </p>
 
-                    <div className="bg-secondary/50 p-6 rounded-3xl mb-8 border-2 border-dashed border-primary/20">
+                    <div className="bg-secondary/50 p-6 rounded-3xl mb-8 border-2 border-dashed border-accent/20">
                         <p className="text-[10px] uppercase font-bold tracking-widest text-muted-foreground mb-2">Ton code promo :</p>
                         <p className="text-3xl font-black tracking-[0.2em] text-foreground">WELCOME10</p>
                     </div>

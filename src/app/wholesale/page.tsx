@@ -59,15 +59,15 @@ const WholesalePage = () => {
                             animate={{ opacity: 1, x: 0 }}
                             className="sticky top-32"
                         >
-                            <h1 className="text-5xl font-bold mb-8 tracking-tighter">Partenariat <br /><span className="text-primary italic">Wholesale</span></h1>
+                            <h1 className="text-5xl font-bold mb-8 tracking-tighter">Partenariat <br /><span className="text-accent italic">Wholesale</span></h1>
                             <p className="text-lg text-muted-foreground mb-12 leading-relaxed">
                                 Devenez revendeur officiel MISSA SHOP. Nous offrons des tarifs dégressifs, des exclusivités et un support dédié pour accompagner votre croissance.
                             </p>
 
                             <div className="space-y-8">
                                 <div className="flex items-start gap-4">
-                                    <div className="p-3 bg-primary/10 rounded-2xl">
-                                        <Package className="w-6 h-6 text-primary" />
+                                    <div className="p-3 bg-primary-dark/10 rounded-2xl">
+                                        <Package className="w-6 h-6 text-primary-dark" />
                                     </div>
                                     <div>
                                         <h4 className="font-bold">Tarifs Compétitifs</h4>
@@ -75,8 +75,8 @@ const WholesalePage = () => {
                                     </div>
                                 </div>
                                 <div className="flex items-start gap-4">
-                                    <div className="p-3 bg-primary/10 rounded-2xl">
-                                        <Globe2 className="w-6 h-6 text-primary" />
+                                    <div className="p-3 bg-primary-dark/10 rounded-2xl">
+                                        <Globe2 className="w-6 h-6 text-primary-dark" />
                                     </div>
                                     <div>
                                         <h4 className="font-bold">Export Global</h4>
@@ -84,8 +84,8 @@ const WholesalePage = () => {
                                     </div>
                                 </div>
                                 <div className="flex items-start gap-4">
-                                    <div className="p-3 bg-primary/10 rounded-2xl">
-                                        <ClipboardList className="w-6 h-6 text-primary" />
+                                    <div className="p-3 bg-primary-dark/10 rounded-2xl">
+                                        <ClipboardList className="w-6 h-6 text-primary-dark" />
                                     </div>
                                     <div>
                                         <h4 className="font-bold">Support Dédié</h4>
@@ -111,7 +111,7 @@ const WholesalePage = () => {
                                         <div className="relative">
                                             <input
                                                 {...register('full_name')}
-                                                className="w-full bg-secondary/50 border-none rounded-2xl px-4 py-4 focus:ring-2 focus:ring-primary transition-all"
+                                                className="w-full bg-secondary/50 border-none rounded-2xl px-4 py-4 focus:ring-2 focus:ring-accent transition-all"
                                                 placeholder="Jean Dupont"
                                             />
                                             {errors.full_name && <p className="text-[10px] text-destructive mt-1 ml-1">{errors.full_name.message}</p>}
@@ -124,7 +124,7 @@ const WholesalePage = () => {
                                         <div className="relative">
                                             <input
                                                 {...register('company_name')}
-                                                className="w-full bg-secondary/50 border-none rounded-2xl px-4 py-4 focus:ring-2 focus:ring-primary transition-all"
+                                                className="w-full bg-secondary/50 border-none rounded-2xl px-4 py-4 focus:ring-2 focus:ring-accent transition-all"
                                                 placeholder="Missa Boutique SARL"
                                             />
                                             {errors.company_name && <p className="text-[10px] text-destructive mt-1 ml-1">{errors.company_name.message}</p>}
@@ -137,7 +137,7 @@ const WholesalePage = () => {
                                         <div className="relative">
                                             <input
                                                 {...register('email')}
-                                                className="w-full bg-secondary/50 border-none rounded-2xl px-4 py-4 focus:ring-2 focus:ring-primary transition-all"
+                                                className="w-full bg-secondary/50 border-none rounded-2xl px-4 py-4 focus:ring-2 focus:ring-accent transition-all"
                                                 placeholder="contact@entreprise.com"
                                             />
                                             {errors.email && <p className="text-[10px] text-destructive mt-1 ml-1">{errors.email.message}</p>}
@@ -150,7 +150,7 @@ const WholesalePage = () => {
                                         <div className="relative">
                                             <input
                                                 {...register('phone')}
-                                                className="w-full bg-secondary/50 border-none rounded-2xl px-4 py-4 focus:ring-2 focus:ring-primary transition-all"
+                                                className="w-full bg-secondary/50 border-none rounded-2xl px-4 py-4 focus:ring-2 focus:ring-accent transition-all"
                                                 placeholder="+509 XXXX XXXX"
                                             />
                                             {errors.phone && <p className="text-[10px] text-destructive mt-1 ml-1">{errors.phone.message}</p>}

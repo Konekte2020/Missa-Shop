@@ -144,7 +144,7 @@ const CheckoutPage = () => {
                         {/* Contact Info */}
                         <section>
                             <h2 className="text-xl font-bold mb-6 flex items-center gap-2">
-                                <span className="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm">1</span>
+                                <span className="w-8 h-8 rounded-full bg-primary-dark text-white flex items-center justify-center text-sm">1</span>
                                 Informations de contact
                             </h2>
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -152,7 +152,7 @@ const CheckoutPage = () => {
                                     <label className="text-xs font-bold uppercase tracking-widest px-1">Email</label>
                                     <input
                                         {...register('email')}
-                                        className="w-full bg-white border border-border rounded-2xl px-4 py-3 focus:ring-2 focus:ring-primary outline-none"
+                                        className="w-full bg-white border border-border rounded-2xl px-4 py-3 focus:ring-2 focus:ring-accent outline-none"
                                         placeholder="votre@email.com"
                                     />
                                     {errors.email && <p className="text-[10px] text-destructive">{errors.email.message}</p>}
@@ -161,7 +161,7 @@ const CheckoutPage = () => {
                                     <label className="text-xs font-bold uppercase tracking-widest px-1">Téléphone</label>
                                     <input
                                         {...register('phone')}
-                                        className="w-full bg-white border border-border rounded-2xl px-4 py-3 focus:ring-2 focus:ring-primary outline-none"
+                                        className="w-full bg-white border border-border rounded-2xl px-4 py-3 focus:ring-2 focus:ring-accent outline-none"
                                         placeholder="+509 XXXX XXXX"
                                     />
                                     {errors.phone && <p className="text-[10px] text-destructive">{errors.phone.message}</p>}
@@ -172,7 +172,7 @@ const CheckoutPage = () => {
                         {/* Shipping Info */}
                         <section>
                             <h2 className="text-xl font-bold mb-6 flex items-center gap-2">
-                                <span className="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm">2</span>
+                                <span className="w-8 h-8 rounded-full bg-primary-dark text-white flex items-center justify-center text-sm">2</span>
                                 Adresse de livraison
                             </h2>
                             <div className="space-y-6">
@@ -180,7 +180,7 @@ const CheckoutPage = () => {
                                     <label className="text-xs font-bold uppercase tracking-widest px-1">Nom Complet</label>
                                     <input
                                         {...register('full_name')}
-                                        className="w-full bg-white border border-border rounded-2xl px-4 py-3 focus:ring-2 focus:ring-primary outline-none"
+                                        className="w-full bg-white border border-border rounded-2xl px-4 py-3 focus:ring-2 focus:ring-accent outline-none"
                                         placeholder="Nom tel qu'il apparaîtra sur l'étiquette"
                                     />
                                     {errors.full_name && <p className="text-[10px] text-destructive">{errors.full_name.message}</p>}
@@ -189,7 +189,7 @@ const CheckoutPage = () => {
                                     <label className="text-xs font-bold uppercase tracking-widest px-1">Adresse</label>
                                     <input
                                         {...register('address')}
-                                        className="w-full bg-white border border-border rounded-2xl px-4 py-3 focus:ring-2 focus:ring-primary outline-none"
+                                        className="w-full bg-white border border-border rounded-2xl px-4 py-3 focus:ring-2 focus:ring-accent outline-none"
                                         placeholder="Numéro et nom de rue"
                                     />
                                     {errors.address && <p className="text-[10px] text-destructive">{errors.address.message}</p>}
@@ -199,7 +199,7 @@ const CheckoutPage = () => {
                                         <label className="text-xs font-bold uppercase tracking-widest px-1">Ville</label>
                                         <input
                                             {...register('city')}
-                                            className="w-full bg-white border border-border rounded-2xl px-4 py-3 focus:ring-2 focus:ring-primary outline-none"
+                                            className="w-full bg-white border border-border rounded-2xl px-4 py-3 focus:ring-2 focus:ring-accent outline-none"
                                         />
                                         {errors.city && <p className="text-[10px] text-destructive">{errors.city.message}</p>}
                                     </div>
@@ -211,7 +211,7 @@ const CheckoutPage = () => {
                                                 const country = countries.find(c => c.code === e.target.value);
                                                 if (country) setSelectedCountry(country);
                                             }}
-                                            className="w-full bg-white border border-border rounded-2xl px-4 py-3 focus:ring-2 focus:ring-primary outline-none"
+                                            className="w-full bg-white border border-border rounded-2xl px-4 py-3 focus:ring-2 focus:ring-accent outline-none"
                                         >
                                             {countries.map(c => (
                                                 <option key={c.code} value={c.code}>{c.name}</option>
@@ -222,7 +222,7 @@ const CheckoutPage = () => {
                                         <label className="text-xs font-bold uppercase tracking-widest px-1">Code Postal</label>
                                         <input
                                             {...register('zip')}
-                                            className="w-full bg-white border border-border rounded-2xl px-4 py-3 focus:ring-2 focus:ring-primary outline-none"
+                                            className="w-full bg-white border border-border rounded-2xl px-4 py-3 focus:ring-2 focus:ring-accent outline-none"
                                         />
                                     </div>
                                 </div>
@@ -232,7 +232,7 @@ const CheckoutPage = () => {
                         {/* Payment Method */}
                         <section>
                             <h2 className="text-xl font-bold mb-6 flex items-center gap-2">
-                                <span className="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm">3</span>
+                                <span className="w-8 h-8 rounded-full bg-primary-dark text-white flex items-center justify-center text-sm">3</span>
                                 Paiement
                             </h2>
 
@@ -241,19 +241,19 @@ const CheckoutPage = () => {
                             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                                 <label className="relative flex items-center p-4 border rounded-2xl cursor-pointer hover:bg-white transition-colors">
                                     <input type="radio" {...register('payment_method')} value="card" className="sr-only peer" />
-                                    <div className="peer-checked:border-primary peer-checked:bg-primary/10 absolute inset-0 border-2 border-transparent rounded-2xl transition-all" />
+                                    <div className="peer-checked:border-accent peer-checked:bg-accent/10 absolute inset-0 border-2 border-transparent rounded-2xl transition-all" />
                                     <CreditCard className="w-5 h-5 mr-3 text-muted-foreground" />
                                     <span className="font-bold text-sm">Carte / Stripe</span>
                                 </label>
                                 <label className="relative flex items-center p-4 border rounded-2xl cursor-pointer hover:bg-white transition-colors">
                                     <input type="radio" {...register('payment_method')} value="paypal" className="sr-only peer" />
-                                    <div className="peer-checked:border-primary peer-checked:bg-primary/10 absolute inset-0 border-2 border-transparent rounded-2xl transition-all" />
+                                    <div className="peer-checked:border-accent peer-checked:bg-accent/10 absolute inset-0 border-2 border-transparent rounded-2xl transition-all" />
                                     <Wallet className="w-5 h-5 mr-3 text-muted-foreground" />
                                     <span className="font-bold text-sm">PayPal</span>
                                 </label>
                                 <label className="relative flex items-center p-4 border rounded-2xl cursor-pointer hover:bg-white transition-colors">
                                     <input type="radio" {...register('payment_method')} value="moncash" className="sr-only peer" />
-                                    <div className="peer-checked:border-primary peer-checked:bg-primary/10 absolute inset-0 border-2 border-transparent rounded-2xl transition-all" />
+                                    <div className="peer-checked:border-accent peer-checked:bg-accent/10 absolute inset-0 border-2 border-transparent rounded-2xl transition-all" />
                                     <span className="font-bold text-sm">MonCash</span>
                                 </label>
                             </div>
@@ -292,7 +292,7 @@ const CheckoutPage = () => {
                                 <div className="border-t border-dashed my-4" />
                                 <div className="flex justify-between text-xl font-bold">
                                     <span>Total</span>
-                                    <span className="text-primary">{formatPrice(cartTotal + selectedCountry.fee)}</span>
+                                    <span className="text-accent">{formatPrice(cartTotal + selectedCountry.fee)}</span>
                                 </div>
                             </div>
 

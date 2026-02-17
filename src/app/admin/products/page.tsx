@@ -216,7 +216,7 @@ const ProductsAdmin = () => {
                 </div>
                 <button
                     onClick={() => setIsModalOpen(true)}
-                    className="btn-primary h-14 px-8 shadow-2xl shadow-primary/20 rounded-2xl"
+                    className="btn-primary h-14 px-8 shadow-2xl shadow-primary-dark/20 rounded-2xl"
                 >
                     <Plus className="w-6 h-6" />
                     NOUVEAU PRODUIT
@@ -232,7 +232,7 @@ const ProductsAdmin = () => {
                             placeholder="Rechercher par nom..."
                             value={searchTerm}
                             onChange={(e) => setSearchTerm(e.target.value)}
-                            className="w-full pl-12 pr-6 py-4 bg-secondary/30 rounded-2xl border-none outline-none focus:ring-2 focus:ring-primary/20 text-sm font-bold shadow-inner"
+                            className="w-full pl-12 pr-6 py-4 bg-secondary/30 rounded-2xl border-none outline-none focus:ring-2 focus:ring-accent/20 text-sm font-bold shadow-inner"
                         />
                     </div>
                 </div>
@@ -276,7 +276,7 @@ const ProductsAdmin = () => {
                                         </span>
                                     </td>
                                     <td className="px-8 py-5 text-right">
-                                        <button className="p-3 hover:bg-primary hover:text-white rounded-2xl transition-all shadow-sm bg-white">
+                                        <button className="p-3 hover:bg-primary-dark hover:text-white rounded-2xl transition-all shadow-sm bg-white">
                                             <Edit2 className="w-4 h-4" />
                                         </button>
                                     </td>
@@ -308,39 +308,39 @@ const ProductsAdmin = () => {
 
                             <form onSubmit={handleCreateProduct} className="space-y-16 pb-12">
                                 <section className="space-y-10">
-                                    <div className="flex items-center gap-3 text-primary">
-                                        <div className="p-3 bg-primary/10 rounded-2xl"><Type className="w-6 h-6" /></div>
+                                    <div className="flex items-center gap-3 text-primary-dark">
+                                        <div className="p-3 bg-primary-dark/10 rounded-2xl"><Type className="w-6 h-6" /></div>
                                         <h3 className="font-black uppercase text-sm tracking-[0.3em]">Identité & Tarification</h3>
                                     </div>
 
                                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8 bg-secondary/20 p-8 rounded-[3rem] border border-secondary">
                                         <div className="space-y-2 md:col-span-2">
                                             <label className="text-[10px] font-black uppercase tracking-widest text-muted-foreground ml-2">Appellation Commerciale</label>
-                                            <input required value={newProduct.name} onChange={e => setNewProduct({ ...newProduct, name: e.target.value })} className="w-full bg-white border-2 border-transparent rounded-[1.5rem] px-6 py-5 outline-none focus:border-primary shadow-sm font-bold" placeholder="Nom du produit..." />
+                                            <input required value={newProduct.name} onChange={e => setNewProduct({ ...newProduct, name: e.target.value })} className="w-full bg-white border-2 border-transparent rounded-[1.5rem] px-6 py-5 outline-none focus:border-accent shadow-sm font-bold" placeholder="Nom du produit..." />
                                         </div>
                                         <div className="space-y-2">
                                             <label className="text-[10px] font-black uppercase tracking-widest text-muted-foreground ml-2">Marque/Ligne</label>
-                                            <input value={newProduct.brand} onChange={e => setNewProduct({ ...newProduct, brand: e.target.value })} className="w-full bg-white border-2 border-transparent rounded-[1.5rem] px-6 py-5 outline-none focus:border-primary shadow-sm font-bold" placeholder="Missa Créations" />
+                                            <input value={newProduct.brand} onChange={e => setNewProduct({ ...newProduct, brand: e.target.value })} className="w-full bg-white border-2 border-transparent rounded-[1.5rem] px-6 py-5 outline-none focus:border-accent shadow-sm font-bold" placeholder="Missa Créations" />
                                         </div>
 
                                         <div className="space-y-2">
                                             <label className="text-[10px] font-black uppercase tracking-widest text-muted-foreground ml-2">Prix de Vente ($)</label>
-                                            <input type="number" step="0.01" required value={newProduct.price} onChange={e => setNewProduct({ ...newProduct, price: e.target.value })} className="w-full bg-white border-2 border-transparent rounded-[1.5rem] px-6 py-5 outline-none focus:border-primary shadow-sm font-black text-primary text-xl" placeholder="0.00" />
+                                            <input type="number" step="0.01" required value={newProduct.price} onChange={e => setNewProduct({ ...newProduct, price: e.target.value })} className="w-full bg-white border-2 border-transparent rounded-[1.5rem] px-6 py-5 outline-none focus:border-accent shadow-sm font-black text-accent text-xl" placeholder="0.00" />
                                         </div>
                                         <div className="space-y-2">
                                             <label className="text-[10px] font-black uppercase tracking-widest text-muted-foreground ml-2">Prix Barré ($)</label>
-                                            <input type="number" step="0.01" value={newProduct.compare_at_price} onChange={e => setNewProduct({ ...newProduct, compare_at_price: e.target.value })} className="w-full bg-white border-2 border-transparent rounded-[1.5rem] px-6 py-5 outline-none focus:border-primary shadow-sm font-bold text-muted-foreground" placeholder="0.00" />
+                                            <input type="number" step="0.01" value={newProduct.compare_at_price} onChange={e => setNewProduct({ ...newProduct, compare_at_price: e.target.value })} className="w-full bg-white border-2 border-transparent rounded-[1.5rem] px-6 py-5 outline-none focus:border-accent shadow-sm font-bold text-muted-foreground" placeholder="0.00" />
                                         </div>
                                         <div className="space-y-2">
                                             <label className="text-[10px] font-black uppercase tracking-widest text-muted-foreground ml-2">Coût Revient ($)</label>
-                                            <input type="number" step="0.01" required value={newProduct.cost_price} onChange={e => setNewProduct({ ...newProduct, cost_price: e.target.value })} className="w-full bg-white border-2 border-transparent rounded-[1.5rem] px-6 py-5 outline-none focus:border-primary shadow-sm font-bold" placeholder="0.00" />
+                                            <input type="number" step="0.01" required value={newProduct.cost_price} onChange={e => setNewProduct({ ...newProduct, cost_price: e.target.value })} className="w-full bg-white border-2 border-transparent rounded-[1.5rem] px-6 py-5 outline-none focus:border-accent shadow-sm font-bold" placeholder="0.00" />
                                         </div>
                                     </div>
                                 </section>
 
                                 <section className="space-y-10">
-                                    <div className="flex items-center gap-3 text-primary">
-                                        <div className="p-3 bg-primary/10 rounded-2xl"><Tag className="w-6 h-6" /></div>
+                                    <div className="flex items-center gap-3 text-primary-dark">
+                                        <div className="p-3 bg-primary-dark/10 rounded-2xl"><Tag className="w-6 h-6" /></div>
                                         <h3 className="font-black uppercase text-sm tracking-[0.3em]">Logistique & Détails</h3>
                                     </div>
 
@@ -352,7 +352,7 @@ const ProductsAdmin = () => {
                                                     required
                                                     value={newProduct.category_id}
                                                     onChange={e => setNewProduct({ ...newProduct, category_id: e.target.value })}
-                                                    className="w-full bg-secondary/50 border-none rounded-[1.5rem] px-6 py-5 outline-none focus:ring-2 focus:ring-primary font-bold appearance-none cursor-pointer"
+                                                    className="w-full bg-secondary/50 border-none rounded-[1.5rem] px-6 py-5 outline-none focus:ring-2 focus:ring-accent font-bold appearance-none cursor-pointer"
                                                 >
                                                     <option value="">Sélectionner le type de produit...</option>
                                                     {/* Grouping categories by prefix if they contain ':' */}
@@ -384,11 +384,11 @@ const ProductsAdmin = () => {
                                         </div>
                                         <div className="space-y-2">
                                             <label className="text-[10px] font-black uppercase tracking-widest text-muted-foreground ml-2">Quantité Disponible</label>
-                                            <input type="number" required value={newProduct.stock_quantity} onChange={e => setNewProduct({ ...newProduct, stock_quantity: e.target.value })} className="w-full bg-secondary/50 border-none rounded-[1.5rem] px-6 py-5 outline-none focus:ring-2 focus:ring-primary font-black" placeholder="0" />
+                                            <input type="number" required value={newProduct.stock_quantity} onChange={e => setNewProduct({ ...newProduct, stock_quantity: e.target.value })} className="w-full bg-secondary/50 border-none rounded-[1.5rem] px-6 py-5 outline-none focus:ring-2 focus:ring-accent font-black" placeholder="0" />
                                         </div>
                                         <div className="space-y-2">
                                             <label className="text-[10px] font-black uppercase tracking-widest text-muted-foreground ml-2">Référence SKU</label>
-                                            <input value={newProduct.product_code} onChange={e => setNewProduct({ ...newProduct, product_code: e.target.value })} className="w-full bg-secondary/50 border-none rounded-[1.5rem] px-6 py-5 outline-none focus:ring-2 focus:ring-primary font-mono text-xs" placeholder="MST-2026-X" />
+                                            <input value={newProduct.product_code} onChange={e => setNewProduct({ ...newProduct, product_code: e.target.value })} className="w-full bg-secondary/50 border-none rounded-[1.5rem] px-6 py-5 outline-none focus:ring-2 focus:ring-accent font-mono text-xs" placeholder="MST-2026-X" />
                                         </div>
 
                                         <div className="col-span-1 md:col-span-3 space-y-4">
@@ -405,8 +405,8 @@ const ProductsAdmin = () => {
                                 </section>
 
                                 <section className="space-y-10">
-                                    <div className="flex items-center gap-3 text-primary">
-                                        <div className="p-3 bg-primary/10 rounded-2xl"><ImageIcon className="w-6 h-6" /></div>
+                                    <div className="flex items-center gap-3 text-primary-dark">
+                                        <div className="p-3 bg-primary-dark/10 rounded-2xl"><ImageIcon className="w-6 h-6" /></div>
                                         <h3 className="font-black uppercase text-sm tracking-[0.3em]">Visuels & Médias</h3>
                                     </div>
 
@@ -451,7 +451,7 @@ const ProductsAdmin = () => {
                                         <div className="space-y-6 flex flex-col justify-center">
                                             <div className="space-y-2">
                                                 <label className="text-[10px] font-black uppercase tracking-widest text-muted-foreground ml-2">Ou Lien URL Direct</label>
-                                                <input value={newProduct.image_url} onChange={e => setNewProduct({ ...newProduct, image_url: e.target.value })} className="w-full bg-secondary/50 border-none rounded-[1.5rem] px-6 py-5 outline-none focus:ring-2 focus:ring-primary font-bold text-xs" placeholder="https://site.com/photo.jpg" />
+                                                <input value={newProduct.image_url} onChange={e => setNewProduct({ ...newProduct, image_url: e.target.value })} className="w-full bg-secondary/50 border-none rounded-[1.5rem] px-6 py-5 outline-none focus:ring-2 focus:ring-accent font-bold text-xs" placeholder="https://site.com/photo.jpg" />
                                             </div>
                                             <div className="bg-primary/5 p-6 rounded-[2rem] border border-primary/10">
                                                 <div className="flex items-start gap-4">
@@ -469,7 +469,7 @@ const ProductsAdmin = () => {
                                     <button
                                         disabled={isSaving || isUploading}
                                         type="submit"
-                                        className="w-full h-20 bg-primary text-white rounded-[2.5rem] font-black text-2xl uppercase tracking-[0.3em] shadow-3xl shadow-primary/40 hover:scale-[1.02] transition-all active:scale-95 disabled:opacity-50 flex items-center justify-center gap-4"
+                                        className="w-full h-20 bg-primary-dark text-white rounded-[2.5rem] font-black text-2xl uppercase tracking-[0.3em] shadow-3xl shadow-primary-dark/40 hover:scale-[1.02] transition-all active:scale-95 disabled:opacity-50 flex items-center justify-center gap-4"
                                     >
                                         {isSaving ? 'Synchronisation...' : 'Valider la Fiche Produit'}
                                         <Save className="w-8 h-8" />

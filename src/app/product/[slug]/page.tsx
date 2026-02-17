@@ -109,7 +109,7 @@ const ProductPage = () => {
     return (
         <EmailWall productId={product.id}>
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 pt-32">
-                <Link href="/catalog" className="inline-flex items-center text-xs font-black uppercase tracking-widest text-muted-foreground hover:text-primary mb-12 group transition-colors">
+                <Link href="/catalog" className="inline-flex items-center text-xs font-black uppercase tracking-widest text-muted-foreground hover:text-accent mb-12 group transition-colors">
                     <ArrowLeft className="w-4 h-4 mr-2 group-hover:-translate-x-2 transition-transform" />
                     Catalogue complet
                 </Link>
@@ -138,7 +138,7 @@ const ProductPage = () => {
                                         onClick={() => setSelectedImage(idx)}
                                         className={cn(
                                             'relative aspect-[3/4] rounded-2xl overflow-hidden border-2 transition-all p-1',
-                                            selectedImage === idx ? 'border-primary' : 'border-transparent shadow-sm'
+                                            selectedImage === idx ? 'border-accent' : 'border-transparent shadow-sm'
                                         )}
                                     >
                                         <Image src={img} alt={`${product.name} ${idx}`} fill className="object-cover rounded-xl" />
@@ -152,7 +152,7 @@ const ProductPage = () => {
                     <div className="flex flex-col pt-4">
                         <div className="mb-10">
                             <div className="flex items-center gap-3 mb-6">
-                                <span className="px-4 py-1.5 bg-primary/10 text-primary text-[10px] font-black rounded-full uppercase tracking-widest">
+                                <span className="px-4 py-1.5 bg-accent/10 text-accent text-[10px] font-black rounded-full uppercase tracking-widest">
                                     {product.category}
                                 </span>
                                 <div className="flex items-center text-yellow-500 text-xs font-bold">
@@ -168,7 +168,7 @@ const ProductPage = () => {
                                 {product.name}
                             </h1>
                             <div className="flex items-baseline gap-4 mb-6">
-                                <p className="text-4xl font-black text-primary tracking-tight">
+                                <p className="text-4xl font-black text-accent tracking-tight">
                                     {formatPrice(product.price)}
                                 </p>
                                 {product.compare_at_price && Number(product.compare_at_price) > Number(product.price) && (
@@ -190,8 +190,8 @@ const ProductPage = () => {
 
                         <div className="mb-10">
                             <div className="flex justify-between items-center mb-6">
-                                <h3 className="text-xs font-black uppercase tracking-[0.2em]">Taille Sélectionnée : <span className="text-primary ml-1">{selectedSize || '...'}</span></h3>
-                                <button className="text-[10px] uppercase font-bold text-muted-foreground border-b border-muted transition-colors hover:text-primary">Guide des tailles</button>
+                                <h3 className="text-xs font-black uppercase tracking-[0.2em]">Taille Sélectionnée : <span className="text-accent ml-1">{selectedSize || '...'}</span></h3>
+                                <button className="text-[10px] uppercase font-bold text-muted-foreground border-b border-muted transition-colors hover:text-accent">Guide des tailles</button>
                             </div>
                             <div className="flex flex-wrap gap-4">
                                 {product.sizes.map((size: string) => (
@@ -201,8 +201,8 @@ const ProductPage = () => {
                                         className={cn(
                                             'min-w-[64px] h-16 rounded-2xl border-2 flex items-center justify-center font-black transition-all text-sm',
                                             selectedSize === size
-                                                ? 'bg-primary border-primary text-primary-foreground scale-110 shadow-xl shadow-primary/20'
-                                                : 'border-secondary hover:border-primary/50 bg-white'
+                                                ? 'bg-accent border-accent text-white scale-110 shadow-xl shadow-accent/20'
+                                                : 'border-secondary hover:border-accent/50 bg-white'
                                         )}
                                     >
                                         {size}
@@ -230,7 +230,7 @@ const ProductPage = () => {
 
                             <button
                                 onClick={handleAddToCart}
-                                className="flex-1 btn-primary h-16 shadow-2xl shadow-primary/30 w-full group overflow-hidden relative"
+                                className="flex-1 btn-primary h-16 shadow-2xl shadow-primary-dark/30 w-full group overflow-hidden relative"
                             >
                                 <motion.div
                                     className="flex items-center justify-center gap-3 relative z-10"
@@ -249,7 +249,7 @@ const ProductPage = () => {
 
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-10 border-t border-secondary">
                             <div className="flex items-center gap-4 group">
-                                <div className="p-4 bg-primary/10 rounded-2xl group-hover:bg-primary group-hover:text-white transition-colors">
+                                <div className="p-4 bg-primary-dark/10 text-primary-dark rounded-2xl group-hover:bg-primary-dark group-hover:text-white transition-colors">
                                     <Truck className="w-6 h-6" />
                                 </div>
                                 <div>
@@ -258,7 +258,7 @@ const ProductPage = () => {
                                 </div>
                             </div>
                             <div className="flex items-center gap-4 group">
-                                <div className="p-4 bg-primary/10 rounded-2xl group-hover:bg-primary group-hover:text-white transition-colors">
+                                <div className="p-4 bg-primary-dark/10 text-primary-dark rounded-2xl group-hover:bg-primary-dark group-hover:text-white transition-colors">
                                     <ShieldCheck className="w-6 h-6" />
                                 </div>
                                 <div>

@@ -106,7 +106,7 @@ const CartPage = () => {
                             </div>
                             <div className="flex justify-between text-sm">
                                 <span className="text-muted-foreground">Frais de livraison</span>
-                                <span className="text-primary font-bold">Gratuit</span>
+                                <span className="text-primary-dark font-bold">Gratuit</span>
                             </div>
                             <div className="border-t border-dashed border-border my-6" />
                             <div className="flex justify-between text-xl font-bold">

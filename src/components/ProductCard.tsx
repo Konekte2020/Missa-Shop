@@ -63,7 +63,7 @@ const ProductCard = ({ product }: { product: any }) => {
                     </div>
 
                     {(product.is_trending || product.isTrending) && (
-                        <div className="absolute top-4 left-4 bg-primary text-primary-foreground text-[10px] font-black px-4 py-1.5 rounded-full uppercase tracking-widest shadow-lg">
+                        <div className="absolute top-4 left-4 bg-accent text-accent-foreground text-[10px] font-black px-4 py-1.5 rounded-full uppercase tracking-widest shadow-lg">
                             TOP
                         </div>
                     )}
@@ -91,7 +91,7 @@ const ProductCard = ({ product }: { product: any }) => {
                     <div className="flex justify-between items-start">
                         <h3 className="text-sm font-bold text-foreground/80 tracking-tight line-clamp-1">{product.name}</h3>
                         <div className="flex flex-col items-end">
-                            <span className="text-sm font-black text-primary">{formatPrice(price)}</span>
+                            <span className="text-sm font-black text-accent">{formatPrice(price)}</span>
                             {hasDiscount && (
                                 <span className="text-[10px] text-muted-foreground line-through font-bold">{formatPrice(comparePrice!)}</span>
                             )}

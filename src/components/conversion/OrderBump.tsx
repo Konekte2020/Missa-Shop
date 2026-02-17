@@ -41,11 +41,11 @@ const OrderBump = () => {
         <div
             className={cn(
                 "my-8 p-6 rounded-[2rem] border-2 border-dashed transition-all cursor-pointer group relative overflow-hidden",
-                added ? "bg-green-50 border-green-200" : "bg-primary/5 border-primary/20 hover:border-primary/50"
+                added ? "bg-green-50 border-green-200" : "bg-accent/5 border-accent/20 hover:border-accent/50"
             )}
             onClick={handleToggle}
         >
-            <div className="absolute top-0 right-0 p-3 bg-primary text-white text-[10px] font-bold uppercase tracking-widest rounded-bl-2xl">
+            <div className="absolute top-0 right-0 p-3 bg-accent text-white text-[10px] font-bold uppercase tracking-widest rounded-bl-2xl">
                 Offre Limitée
             </div>
 
@@ -56,7 +56,7 @@ const OrderBump = () => {
                             <Check className="w-4 h-4" />
                         </div>
                     ) : (
-                        <div className="w-6 h-6 border-2 border-primary rounded-full flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+                        <div className="w-6 h-6 border-2 border-accent rounded-full flex items-center justify-center text-accent group-hover:scale-110 transition-transform">
                             <Plus className="w-4 h-4" />
                         </div>
                     )}
@@ -64,7 +64,7 @@ const OrderBump = () => {
 
                 <div className="flex-1">
                     <div className="flex items-center gap-2 mb-1">
-                        <Sparkles className="w-4 h-4 text-primary" />
+                        <Sparkles className="w-4 h-4 text-accent" />
                         <h4 className="font-bold text-sm tracking-tight">Ajouter l'Assurance Premium</h4>
                     </div>
                     <p className="text-xs text-muted-foreground leading-relaxed pr-8">
@@ -73,7 +73,7 @@ const OrderBump = () => {
                 </div>
 
                 <div className="text-right flex flex-col justify-center h-full">
-                    <span className="text-lg font-black text-primary">+{formatPrice(bumpProduct.price)}</span>
+                    <span className="text-lg font-black text-accent">+{formatPrice(bumpProduct.price)}</span>
                 </div>
             </div>
         </div>

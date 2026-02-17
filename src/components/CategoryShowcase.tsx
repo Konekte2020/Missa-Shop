@@ -39,7 +39,7 @@ const CategoryShowcase = () => {
                     <h2 className="text-3xl font-bold tracking-tight mb-2">Parcourir par catégorie</h2>
                     <p className="text-muted-foreground">Trouvez exactement ce que vous cherchez.</p>
                 </div>
-                <Link href="/catalog" className="text-sm font-semibold border-b-2 border-primary pb-1 hover:text-primary transition-colors">
+                <Link href="/catalog" className="text-sm font-semibold border-b-2 border-accent pb-1 hover:text-accent transition-colors">
                     Voir tout le catalogue
                 </Link>
             </div>

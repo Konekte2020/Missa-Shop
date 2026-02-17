@@ -50,10 +50,10 @@ const CrossSell = ({ currentCategory, limit = 2 }: CrossSellProps) => {
                         </div>
                         <div className="flex-1">
                             <h4 className="text-xs font-bold line-clamp-1">{item.name}</h4>
-                            <p className="text-xs text-primary font-bold">{formatPrice(item.price)}</p>
+                            <p className="text-xs text-accent font-bold">{formatPrice(item.price)}</p>
                             <button
                                 onClick={() => handleAdd(item)}
-                                className="mt-2 flex items-center gap-1 text-[10px] font-bold uppercase tracking-widest text-muted-foreground hover:text-primary transition-colors"
+                                className="mt-2 flex items-center gap-1 text-[10px] font-bold uppercase tracking-widest text-muted-foreground hover:text-accent transition-colors"
                             >
                                 <Plus className="w-3 h-3" />
                                 Ajouter

@@ -127,8 +127,8 @@ const CatalogContent = () => {
                             className={cn(
                                 'whitespace-nowrap px-8 py-3 rounded-2xl text-xs font-black uppercase tracking-widest transition-all border',
                                 selectedCategory === cat
-                                    ? 'bg-primary border-primary text-primary-foreground shadow-xl shadow-primary/20 scale-105'
-                                    : 'bg-white border-secondary hover:border-primary/50 text-muted-foreground'
+                                    ? 'bg-accent border-accent text-white shadow-xl shadow-accent/20 scale-105'
+                                    : 'bg-white border-secondary hover:border-accent/50 text-muted-foreground'
                             )}
                         >
                             {cat}
@@ -144,7 +144,7 @@ const CatalogContent = () => {
                             placeholder="Rechercher un modèle..."
                             value={searchQuery}
                             onChange={(e) => setSearchQuery(e.target.value)}
-                            className="w-full pl-12 pr-6 py-4 bg-white border border-secondary rounded-2xl outline-none focus:ring-2 focus:ring-primary/20 text-sm shadow-sm transition-all"
+                            className="w-full pl-12 pr-6 py-4 bg-white border border-secondary rounded-2xl outline-none focus:ring-2 focus:ring-accent/20 text-sm shadow-sm transition-all"
                         />
                     </div>
                 </div>

@@ -110,7 +110,7 @@ const AdminDashboard = () => {
                     value={stats.orderCount}
                     icon={ShoppingBag}
                     trend="+5%"
-                    color="bg-primary/10 text-primary"
+                    color="bg-primary-dark/10 text-primary-dark"
                 />
                 <StatCard
                     title="Clients"
@@ -130,7 +130,7 @@ const AdminDashboard = () => {
                 <div className="bg-white p-8 rounded-[3rem] border border-secondary">
                     <div className="flex justify-between items-center mb-8">
                         <h2 className="font-bold text-lg">Activités Récentes</h2>
-                        <button className="text-primary text-xs font-bold uppercase tracking-widest">Voir tout</button>
+                        <button className="text-primary-dark text-xs font-bold uppercase tracking-widest">Voir tout</button>
                     </div>
                     <div className="space-y-6">
                         {[1, 2, 3].map((_, i) => (
@@ -143,18 +143,18 @@ const AdminDashboard = () => {
                                     <p className="text-[10px] text-muted-foreground uppercase font-medium">Il y a 10 minutes • PayPal</p>
                                 </div>
                                 <div className="font-bold text-sm">+ $125.00</div>
-                                <ArrowUpRight className="w-4 h-4 text-muted-foreground group-hover:text-primary transition-colors" />
+                                <ArrowUpRight className="w-4 h-4 text-muted-foreground group-hover:text-primary-dark transition-colors" />
                             </div>
                         ))}
                     </div>
                 </div>
 
-                <div className="bg-pink- gradient p-8 rounded-[3rem] text-white flex flex-col justify-between" style={{ background: 'linear-gradient(135deg, #FFADAD 0%, #FFD1D1 100%)' }}>
+                <div className="bg-primary-dark p-8 rounded-[3rem] text-white flex flex-col justify-between" style={{ background: 'linear-gradient(135deg, hsl(var(--primary-dark)) 0%, hsl(var(--primary)) 100%)' }}>
                     <div>
                         <h2 className="text-3xl font-black mb-4 tracking-tighter">Boostez vos ventes !</h2>
                         <p className="text-white/80 text-sm leading-relaxed mb-8">Utilisez les nouveaux outils de conversion pour augmenter votre panier moyen de 15% dès aujourd'hui.</p>
                     </div>
-                    <Link href="/admin/settings" className="bg-white text-primary h-14 rounded-2xl flex items-center justify-center font-bold shadow-xl hover:scale-105 transition-transform">
+                    <Link href="/admin/settings" className="bg-white text-primary-dark h-14 rounded-2xl flex items-center justify-center font-bold shadow-xl hover:scale-105 transition-transform">
                         Configurer les Upsells
                     </Link>
                 </div>

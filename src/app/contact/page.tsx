@@ -37,7 +37,7 @@ export default function ContactPage() {
 
                     <div className="space-y-8">
                         <div className="flex items-center gap-4">
-                            <div className="p-4 bg-primary/10 rounded-2xl text-primary">
+                            <div className="p-4 bg-primary-dark/10 rounded-2xl text-primary-dark">
                                 <Mail className="w-6 h-6" />
                             </div>
                             <div>
@@ -46,7 +46,7 @@ export default function ContactPage() {
                             </div>
                         </div>
                         <div className="flex items-center gap-4">
-                            <div className="p-4 bg-primary/10 rounded-2xl text-primary">
+                            <div className="p-4 bg-primary-dark/10 rounded-2xl text-primary-dark">
                                 <Phone className="w-6 h-6" />
                             </div>
                             <div>
@@ -61,15 +61,15 @@ export default function ContactPage() {
                     <form onSubmit={handleSubmit} className="space-y-6">
                         <div className="space-y-2">
                             <label className="text-xs font-bold uppercase tracking-widest px-1">Nom complet</label>
-                            <input className="w-full bg-secondary/50 border-none rounded-2xl px-6 py-4 outline-none focus:ring-2 focus:ring-primary" placeholder="Jean Dupont" required />
+                            <input className="w-full bg-secondary/50 border-none rounded-2xl px-6 py-4 outline-none focus:ring-2 focus:ring-accent" placeholder="Jean Dupont" required />
                         </div>
                         <div className="space-y-2">
                             <label className="text-xs font-bold uppercase tracking-widest px-1">Email</label>
-                            <input type="email" className="w-full bg-secondary/50 border-none rounded-2xl px-6 py-4 outline-none focus:ring-2 focus:ring-primary" placeholder="jean@email.com" required />
+                            <input type="email" className="w-full bg-secondary/50 border-none rounded-2xl px-6 py-4 outline-none focus:ring-2 focus:ring-accent" placeholder="jean@email.com" required />
                         </div>
                         <div className="space-y-2">
                             <label className="text-xs font-bold uppercase tracking-widest px-1">Message</label>
-                            <textarea rows={4} className="w-full bg-secondary/50 border-none rounded-2xl px-6 py-4 outline-none focus:ring-2 focus:ring-primary" placeholder="Comment pouvons-nous vous aider ?" required />
+                            <textarea rows={4} className="w-full bg-secondary/50 border-none rounded-2xl px-6 py-4 outline-none focus:ring-2 focus:ring-accent" placeholder="Comment pouvons-nous vous aider ?" required />
                         </div>
                         <button type="submit" className="w-full btn-primary h-14 text-lg">
                             Envoyer le message

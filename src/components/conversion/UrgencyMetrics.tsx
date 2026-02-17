@@ -21,15 +21,15 @@ export const SocialProof = ({ productId }: SocialProofProps) => {
     return (
         <div className="flex items-center gap-3 bg-secondary/30 p-4 rounded-2xl mb-6">
             <div className="relative">
-                <Eye className="w-5 h-5 text-primary" />
+                <Eye className="w-5 h-5 text-accent" />
                 <motion.span
                     animate={{ opacity: [0, 1, 0] }}
                     transition={{ repeat: Infinity, duration: 1 }}
-                    className="absolute top-0 right-0 w-2 h-2 bg-primary rounded-full"
+                    className="absolute top-0 right-0 w-2 h-2 bg-accent rounded-full"
                 />
             </div>
             <p className="text-xs font-bold leading-none">
-                <span className="text-primary">{viewers} personnes</span> regardent cet article en ce moment
+                <span className="text-accent">{viewers} personnes</span> regardent cet article en ce moment
             </p>
         </div>
     );
@@ -94,8 +94,8 @@ export const LiveConversionPulse = () => {
                     exit={{ opacity: 0, x: -50 }}
                     className="fixed bottom-8 left-8 z-[150] bg-white border border-secondary shadow-2xl rounded-2xl p-4 flex items-center gap-4 hidden md:flex"
                 >
-                    <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center">
-                        <ShoppingBag className="w-5 h-5 text-primary" />
+                    <div className="w-10 h-10 bg-primary-dark/10 rounded-full flex items-center justify-center">
+                        <ShoppingBag className="w-5 h-5 text-primary-dark" />
                     </div>
                     <div>
                         <p className="text-xs font-bold tracking-tight">

@@ -48,13 +48,13 @@ const Hero = () => {
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.2 }}
                     >
-                        <span className="inline-block px-4 py-1.5 bg-primary/20 text-primary-foreground text-xs font-bold rounded-full mb-6 uppercase tracking-widest">
+                        <span className="inline-block px-4 py-1.5 bg-primary-dark/10 text-primary-dark text-xs font-bold rounded-full mb-6 uppercase tracking-widest">
                             COLLECTION 2026
                         </span>
                         <h1 className="text-6xl md:text-8xl font-bold tracking-tighter leading-[0.9] mb-8 whitespace-pre-line">
                             {content.hero_title}
                         </h1>
-                        <p className="text-lg text-muted-foreground mb-10 max-w-xl leading-relaxed">
+                        <p className="text-xl text-foreground/80 font-medium mb-10 max-w-xl leading-relaxed">
                             {content.hero_subtitle}
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4">

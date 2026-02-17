@@ -105,7 +105,7 @@ export default function Home() {
               <div key={idx} className="group">
                 {feature.link ? (
                   <Link href={feature.link} className="flex flex-col items-center text-center hover:scale-105 transition-transform cursor-pointer">
-                    <div className="mb-4 text-primary bg-primary/10 p-4 rounded-2xl group-hover:bg-primary group-hover:text-white transition-colors">
+                    <div className="mb-4 text-primary-dark bg-primary-dark/10 p-4 rounded-2xl group-hover:bg-primary-dark group-hover:text-white transition-colors">
                       <feature.icon className="w-8 h-8" />
                     </div>
                     <h3 className="font-bold text-sm mb-1">{feature.title}</h3>
@@ -113,7 +113,7 @@ export default function Home() {
                   </Link>
                 ) : (
                   <div className="flex flex-col items-center text-center">
-                    <div className="mb-4 text-primary bg-primary/10 p-4 rounded-2xl">
+                    <div className="mb-4 text-primary-dark bg-primary-dark/10 p-4 rounded-2xl">
                       <feature.icon className="w-8 h-8" />
                     </div>
                     <h3 className="font-bold text-sm mb-1">{feature.title}</h3>
@@ -136,7 +136,7 @@ export default function Home() {
               <h2 className="text-3xl font-bold tracking-tight mb-2">{cms.featured_title}</h2>
               <p className="text-muted-foreground">Découvrez nos produits les plus populaires.</p>
             </div>
-            <Link href="/catalog?filter=trending" className="text-sm font-semibold border-b-2 border-primary pb-1 hover:text-primary transition-colors">
+            <Link href="/catalog?filter=trending" className="text-sm font-semibold border-b-2 border-accent pb-1 hover:text-accent transition-colors">
               Tout voir
             </Link>
           </div>
@@ -162,7 +162,7 @@ export default function Home() {
             <p className="text-xl opacity-90 mb-12 leading-relaxed max-w-xl">
               {cms.wholesale_desc}
             </p>
-            <Link href="/wholesale" className="inline-flex items-center justify-center px-10 py-5 bg-white text-black font-black uppercase text-sm tracking-widest rounded-full hover:bg-primary hover:text-white transition-all transform hover:scale-105 shadow-2xl">
+            <Link href="/wholesale" className="inline-flex items-center justify-center px-10 py-5 bg-white text-black font-black uppercase text-sm tracking-widest rounded-full hover:bg-accent hover:text-white transition-all transform hover:scale-105 shadow-2xl">
               Demande Wholesale
             </Link>
           </div>

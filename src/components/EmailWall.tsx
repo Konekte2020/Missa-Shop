@@ -74,11 +74,11 @@ const EmailWall = ({ children, productId }: EmailWallProps) => {
                     animate={{ opacity: 1, scale: 1, y: 0 }}
                     className="bg-white rounded-3xl p-8 md:p-12 max-w-md w-full shadow-2xl text-center relative overflow-hidden"
                 >
-                    <div className="absolute top-0 left-0 w-full h-2 bg-primary" />
+                    <div className="absolute top-0 left-0 w-full h-2 bg-accent" />
 
                     <div className="mb-6 flex justify-center">
-                        <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center">
-                            <Lock className="w-8 h-8 text-primary" />
+                        <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center">
+                            <Lock className="w-8 h-8 text-accent" />
                         </div>
                     </div>
 
@@ -96,7 +96,7 @@ const EmailWall = ({ children, productId }: EmailWallProps) => {
                                 value={email}
                                 onChange={(e) => setEmail(e.target.value)}
                                 placeholder="votre@email.com"
-                                className="w-full pl-12 pr-4 py-4 bg-secondary rounded-2xl border-none focus:ring-2 focus:ring-primary outline-none transition-all"
+                                className="w-full pl-12 pr-4 py-4 bg-secondary rounded-2xl border-none focus:ring-2 focus:ring-accent outline-none transition-all"
                             />
                         </div>
 

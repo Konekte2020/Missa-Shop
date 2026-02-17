@@ -68,12 +68,12 @@ const OneClickUpsell = () => {
                 </div>
 
                 <div className="bg-[#fafafa] rounded-[3rem] p-8 md:p-16 flex flex-col md:row gap-12 border border-secondary shadow-xl relative overflow-hidden">
-                    <div className="absolute -top-10 -left-10 w-40 h-40 bg-primary/10 rounded-full blur-3xl" />
+                    <div className="absolute -top-10 -left-10 w-40 h-40 bg-primary-dark/10 rounded-full blur-3xl" />
 
                     <div className="md:w-1/2">
                         <div className="relative aspect-square rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white">
                             <Image src={upsellProduct.image} alt={upsellProduct.name} fill className="object-cover" />
-                            <div className="absolute top-4 left-4 bg-primary text-white font-bold px-4 py-2 rounded-xl text-lg">
+                            <div className="absolute top-4 left-4 bg-accent text-white font-bold px-4 py-2 rounded-xl text-lg">
                                 -50%
                             </div>
                         </div>
@@ -83,7 +83,7 @@ const OneClickUpsell = () => {
                         <h2 className="text-3xl font-bold mb-4">{upsellProduct.name}</h2>
                         <div className="flex items-center gap-3 mb-6">
                             <span className="text-muted-foreground line-through text-xl">{formatPrice(upsellProduct.originalPrice)}</span>
-                            <span className="text-4xl font-black text-primary">{formatPrice(upsellProduct.offerPrice)}</span>
+                            <span className="text-4xl font-black text-accent">{formatPrice(upsellProduct.offerPrice)}</span>
                         </div>
 
                         <p className="text-muted-foreground leading-relaxed mb-8">
@@ -94,7 +94,7 @@ const OneClickUpsell = () => {
                             <button
                                 onClick={handleAccept}
                                 disabled={loading}
-                                className="w-full btn-primary h-16 text-xl shadow-xl shadow-primary/30 group"
+                                className="w-full btn-primary h-16 text-xl shadow-xl shadow-primary-dark/30 group"
                             >
                                 {loading ? 'Traitement...' : 'OUI ! AJOUTER À MA COMMANDE'}
                                 {!loading && <ArrowRight className="w-6 h-6 ml-2 group-hover:translate-x-1 transition-transform" />}
@@ -114,7 +114,7 @@ const OneClickUpsell = () => {
                                 Achat Sécurisé 1-Click
                             </div>
                             <div className="flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest bg-white px-3 py-1.5 rounded-full shadow-sm">
-                                <ShoppingCart className="w-4 h-4 text-primary" />
+                                <ShoppingCart className="w-4 h-4 text-accent" />
                                 Garantie Satisfait
                             </div>
                         </div>

@@ -67,14 +67,14 @@ const Navbar = () => {
             <nav
                 className={cn(
                     'transition-all duration-300',
-                    scrolled ? 'bg-white/80 backdrop-blur-md shadow-sm py-3' : 'bg-transparent py-5'
+                    scrolled ? 'bg-primary-dark/95 text-white backdrop-blur-md shadow-lg py-3' : 'bg-transparent py-5'
                 )}
             >
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="flex justify-between items-center">
                         <div className="flex items-center">
                             <Link href="/" className="text-2xl font-bold tracking-tighter">
-                                MISSA<span className="text-primary font-light">SHOP</span>
+                                MISSA<span className="text-accent font-light">SHOP</span>
                             </Link>
                         </div>
 
@@ -84,8 +84,8 @@ const Navbar = () => {
                                     key={link.name}
                                     href={link.href}
                                     className={cn(
-                                        'text-sm font-medium transition-colors hover:text-primary',
-                                        pathname === link.href ? 'text-primary' : (scrolled ? 'text-foreground/80' : 'text-foreground/80')
+                                        'text-sm font-medium transition-colors hover:text-accent',
+                                        pathname === link.href ? 'text-accent' : (scrolled ? 'text-white/80' : 'text-foreground/80')
                                     )}
                                 >
                                     {link.name}
@@ -97,10 +97,10 @@ const Navbar = () => {
                             <button className="p-2 hover:bg-secondary rounded-full transition-colors">
                                 <Search className="w-5 h-5" />
                             </button>
-                            <Link href="/cart" className="p-2 hover:bg-secondary rounded-full transition-colors relative">
+                            <Link href="/cart" className={cn("p-2 rounded-full transition-colors relative", scrolled ? "hover:bg-white/10" : "hover:bg-secondary")}>
                                 <ShoppingBag className="w-5 h-5" />
                                 {cartCount > 0 && (
-                                    <span className="absolute -top-1 -right-1 bg-primary text-primary-foreground text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center">
+                                    <span className="absolute -top-1 -right-1 bg-accent text-accent-foreground text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center">
                                         {cartCount}
                                     </span>
                                 )}
